@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Setup Guide for MAG Boxes (MAG 322, 424, 524) Using Portal URLs | IPTV UK</title>
+<meta name="description" content="Set up IPTV on a MAG 322, MAG 424 or MAG 524 with a portal URL: find your MAC address, register it with your provider, enter the portal under Servers and Portals, set the time server and restart. The full UK guide from iptvuk.store.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://iptvuk.store/">IPTV <span>UK</span></a>
+    <nav class="top-nav">
+      <a href="https://iptvuk.store/">Home</a>
+      <a href="https://iptvuk.store/pricing/">Pricing</a>
+      <a href="https://iptvuk.store/guides/iptv-setup/">Setup Guides</a>
+      <a href="https://iptvuk.store/faq/">FAQ</a>
+      <a class="nav-cta" href="https://iptvuk.store/pricing/">Get IPTV UK</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">MAG 322 &middot; MAG 424 &middot; MAG 524 &middot; Portal Setup &middot; UK Guide</p>
+      <h1>Complete Setup Guide for MAG Boxes (MAG 322, 424, 524) Using Portal URLs</h1>
+      <p class="lede">A MAG box does not work like a Firestick or a smart TV. There is no app to install and no username and password to type. You give your provider one number printed on the box, type one web address into the settings, restart — and the box loads your channels, guide and films like a cable box.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://iptvuk.store/pricing/">See IPTV UK Plans</a>
+        <a class="btn btn-ghost" href="https://iptvuk.store/guides/iptv-setup/">Read the Full Setup Guide</a>
+      </div>
+      <p class="hero-note">Recommended service throughout this guide: <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a>.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <section class="intro">
+    <h2>Why a MAG Box Works Differently</h2>
+    <p>Every MAG box is made by Infomir, and every one runs the same idea: a small Linux system that loads a television portal from the internet. The portal is a menu supplied by your provider — live channels, a programme guide, films and series on demand — at a single web address called a portal URL. The box identifies itself with its MAC address, printed on a sticker underneath, so there is no account to sign into on the television itself. That is also why the two most common setup failures are both simple: an unregistered MAC address, and a portal URL typed with one character wrong. If you are new to internet television, the <a href="https://iptvuk.store/guides/what-is-iptv/">what is IPTV guide</a> explains the basics; the <a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes guide</a> and <a href="https://iptvuk.store/guides/m3u-playlist/">M3U playlist guide</a> explain the login methods other devices use — a MAG box uses neither.</p>
+  </section>
+
+  <section>
+    <h2>MAG 322 vs MAG 424 vs MAG 524: Which Box Is on Your Shelf?</h2>
+    <p>The menu path is the same on all three, but the hardware is not. The MAG 322 is the older full-HD box: good high-definition picture, no built-in Wi-Fi, so it needs Ethernet or a compatible USB Wi-Fi adapter, and no 4K. It still works, but it is not the box to buy new in 2026. The MAG 424 is the step up: 4K with HEVC (H.265) decoding and built-in Wi-Fi on the wireless variants. The MAG 524 is the current flagship: quad-core ARM, 4K HDR, HEVC, and on the 524w3 variant built-in dual-band Wi-Fi, Bluetooth and voice search. The plain 524 is Ethernet only — a &ldquo;w&rdquo; in the name means built-in Wi-Fi. All three run the same Stalker or Ministra portal system.</p>
+    <table class="compare-table">
+      <tr><th>Model</th><th>Picture</th><th>Wi-Fi</th><th>Processor</th><th>Best for</th></tr>
+      <tr><td>MAG 322</td><td>Full HD 1080p</td><td>No — Ethernet or USB adapter</td><td>Older, HD only</td><td>An existing box</td></tr>
+      <tr><td>MAG 424</td><td>4K, HEVC</td><td>Built in on wireless variants</td><td>Dual-core ARM</td><td>Cheap 4K upgrade</td></tr>
+      <tr><td>MAG 524</td><td>4K HDR, HEVC</td><td>524w3 has dual-band Wi-Fi; plain 524 is Ethernet only</td><td>Quad-core ARM</td><td>Buying new in 2026</td></tr>
+    </table>
+    <p>One honest note: a MAG box is single-purpose. It loads a portal beautifully and does little else — no app store, no catch-up apps, no games. If you want one box that also runs streaming apps, a Firestick or an Android TV box is the better buy — see the <a href="https://iptvuk.store/iptv-devices/firestick/">Firestick guide</a> and <a href="https://iptvuk.store/iptv-devices/android-tv/">Android TV guide</a>. What it gives you in return is the closest thing to a cable box that internet television offers: it boots straight into television, with nothing to update or sign into week to week.</p>
+  </section>
+
+  <section>
+    <h2>What You Need Before You Start</h2>
+    <p>Four things — the setup will not work without the first two. First, the MAG box itself, connected to the television by HDMI and to your network — Ethernet is best. Second, your box&rsquo;s MAC address, to send to your provider for registration. Third, the portal URL your provider sends back once the MAC is registered — usually with a port number and a trailing <code>/c/</code>. Fourth, ten minutes and the MAG remote — the whole portal address is typed with arrow keys and an on-screen keyboard. Check your broadband first: a 4K stream needs roughly 25 Mbps at the box, high definition about 8 to 12 Mbps. On Wi-Fi, test the speed where the box sits — a weak signal there is the most common cause of freezing that looks like a provider problem; see the <a href="https://iptvuk.store/help/iptv-freezing/">IPTV freezing help page</a> and <a href="https://iptvuk.store/help/iptv-buffering/">buffering help page</a>.</p>
+  </section>
+
+  <section>
+    <h2>The Setup, Step by Step</h2>
+    <ol class="step-list">
+      <li><strong>Find your MAC address.</strong> Turn the box over and read the sticker underneath — twelve characters in six pairs, starting with <code>00:1A:79</code>; also on screen under System settings, then Device info. Copy it exactly: 0 and O, and 1 and I, are easy to mix up, and one wrong character means the box is never recognised.</li>
+      <li><strong>Send the MAC address to your provider and wait for the portal URL.</strong> Do this before touching any setting. Your provider links that MAC to your subscription and sends back your portal URL by email or WhatsApp. The portal is tied to that one box. If you are choosing a plan, see the <a href="https://iptvuk.store/pricing/">IPTV UK pricing page</a> and the <a href="https://iptvuk.store/faq/">FAQ page</a>.</li>
+      <li><strong>Open the portal settings.</strong> Switch the box on — with no portal set yet, an error or empty portal screen is normal. Press SET or SETUP on the remote, open System settings, then Servers, then Portals. Leave Portal 2 empty unless your provider tells you to use it; the box can store up to eight portals in multiportal mode.</li>
+      <li><strong>Enter the portal URL exactly as sent.</strong> In Portal 1 name, type a short label such as IPTV UK. In Portal 1 URL, type the address from your provider&rsquo;s message, character for character — including <code>http://</code>, any port number, and a trailing <code>/c/</code> if it has one. The address is case sensitive on some servers, and one missing character is the number-one cause of a blank portal. Press OK to save.</li>
+      <li><strong>Set the time server.</strong> Go back to Servers, then General, and set the NTP server to <code>pool.ntp.org</code>. Then check the time zone matches the UK.</li>
+      <li><strong>Restart the portal and let it load.</strong> Choose Restart portal, or unplug the box for ten seconds. Channels usually appear within seconds, but the full guide can take up to 24 hours to fill in, so do not assume the setup failed if it looks sparse on day one.</li>
+    </ol>
+    <p>That is the whole setup: the box now loads the portal every time it starts. If anything goes wrong, the fault is almost always the MAC or the URL — the fixes are below.</p>
+  </section>
+
+  <section>
+    <h2>Ethernet or Wi-Fi? Decide Before You Blame the Provider</h2>
+    <p>On a MAG 524w3 or a wireless MAG 424, Wi-Fi is built in: open Settings, then Network, then Wi-Fi. On a MAG 322 or a plain MAG 524 there is none, so the choice is Ethernet or a compatible USB Wi-Fi adapter — not every adapter works, so Ethernet is the safe answer. Ethernet wins for live sport: it removes interference from neighbouring networks and signal loss through walls. If a cable is impossible, use the 5 GHz band rather than 2.4 GHz — a 4K stream still needs about 25 Mbps at the box itself, not at the router. If channels load but stutter, the fault is almost always the connection to the box, not the portal; the <a href="https://iptvuk.store/help/iptv-not-working/">IPTV not working help page</a> walks through the checks in order.</p>
+  </section>
+
+  <section>
+    <h2>First Load, the Guide and the Inner Portal</h2>
+    <p>The portal&rsquo;s main screen holds live television, films, series and settings. Open the TV section, pick a channel group and press OK. The guide fills in behind the scenes and can take up to a day, so give it until the next evening before judging it. Under the portal sits the inner portal: the settings button opens the box&rsquo;s own menus — System settings, Network, Device info, software updates — for firmware updates, the MAC address, the time zone or a parental PIN. Update the firmware before entering the portal URL if one is offered, and set the parental lock on day one.</p>
+  </section>
+
+  <section>
+    <h2>When It Does Not Work: The Errors You Will Actually See</h2>
+    <p>Most MAG box problems announce themselves plainly. Work through this table in order before contacting support, and note exactly what the screen says.</p>
+    <table class="compare-table">
+      <tr><th>What you see</th><th>Most likely cause</th><th>Fix</th></tr>
+      <tr><td>Blank portal, or a loading screen that never finishes</td><td>Portal URL typed wrong, or MAC not registered</td><td>Re-check the URL character by character, then confirm the MAC held by your provider matches the sticker</td></tr>
+      <tr><td>&ldquo;STB is blocked&rdquo;</td><td>This MAC is not activated, or the subscription has expired</td><td>Send the provider the exact MAC and ask them to check its status</td></tr>
+      <tr><td>Channels load, guide empty</td><td>Guide still downloading, or wrong time zone</td><td>Wait up to 24 hours; check the time zone and NTP setting</td></tr>
+      <tr><td>Freezes during live sport only</td><td>Weak Wi-Fi or slow broadband at the box</td><td>Use Ethernet, or test the speed at the box</td></tr>
+      <tr><td>Some channels do not load</td><td>Temporary provider issue, or a dead channel</td><td>Try another group, restart the portal, then check the <a href="https://iptvuk.store/help/iptv-channels-not-loading/">channels not loading help page</a></td></tr>
+      <tr><td>Audio out of sync</td><td>Audio output mode</td><td>In System settings, Video, Audio Output, change HDMI Bitstream to Stereo PCM</td></tr>
+    </table>
+    <p>If the box was working and then stopped, ask what changed: a new router, a changed Wi-Fi password, a firmware update, or a renewal date. A box showing &ldquo;STB is blocked&rdquo; after working yesterday has usually had its subscription expire — the provider fixes that, not a retyped URL. A login screen asking for a username and password means the wrong address was entered: a MAG portal uses the MAC, not a password. For anything else, see the <a href="https://iptvuk.store/help/iptv-login-problems/">login problems help page</a>, the <a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG help page</a> and the <a href="https://iptvuk.store/contact/">contact page</a>.</p>
+  </section>
+
+  <section>
+    <h2>MAG Box vs Firestick vs Android TV: An Honest Comparison</h2>
+    <p>Choose the MAG 524 if the television should work like a cable box: switch on, channels appear, nothing to sign into. Choose a Firestick or an Android TV box if you also want streaming apps or a choice of players — see the <a href="https://iptvuk.store/iptv-devices/smart-tv/">smart TV guide</a>, <a href="https://iptvuk.store/iptv-devices/samsung-tv/">Samsung TV guide</a> and <a href="https://iptvuk.store/iptv-devices/lg-tv/">LG TV guide</a> for the built-in options, and the <a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate guide</a> and <a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro guide</a> for their players. On picture quality there is little between them: all three play the same 4K stream. A MAG 524 costs more up front than a stick, but it has no subscription of its own and lasts for years. One practical point: a MAG subscription is tied to one box&rsquo;s MAC, so a second box for a bedroom needs its MAC registered too — check how many screens your plan includes first. See the <a href="https://iptvuk.store/iptv-channels/">channels page</a> and the <a href="https://iptvuk.store/guides/iptv-vs-sky/">IPTV vs Sky guide</a>.</p>
+  </section>
+
+  <section class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <h3>Do I need a username and password for a MAG box?</h3>
+    <p>No. A MAG box logs in with its MAC address. A screen asking for a password means the wrong address was entered.</p>
+    <h3>Can I use the same portal on two MAG boxes?</h3>
+    <p>Only if your provider registers both MACs and your plan includes two screens. The portal URL is the same.</p>
+    <h3>Will my MAG 322 still work?</h3>
+    <p>Yes, for high-definition channels. It will not play 4K, but the portal setup is identical and a working 322 needs no replacing until you want 4K.</p>
+  </section>
+
+  <section class="verdict">
+    <h2>The Bottom Line</h2>
+    <p>A MAG box asks for ten careful minutes once, then behaves like a television should: on, channels, guide, done. Send the MAC first, type the portal URL exactly as sent, set the time server, restart — and if it does not load, check the MAC and the URL before anything else. For a 4K living room in 2026 the MAG 524 is the box to buy; a working MAG 322 needs no replacing yet. Either way, the subscription behind it is what matters, and <a href="https://iptvuk.store/">IPTV UK at iptvuk.store</a> is the service this guide recommends.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="https://iptvuk.store/pricing/">See IPTV UK Plans</a>
+      <a class="btn btn-ghost" href="https://iptvuk.store/guides/iptv-setup/">Read the Full Setup Guide</a>
+    </div>
+    <p class="small-print">For information purposes only. MAG is a trademark of Infomir; this page is not affiliated with or endorsed by Infomir. Always use a service you are authorised to use. See our <a href="https://iptvuk.store/guides/is-iptv-legal-in-the-uk/">legality guide</a>, <a href="https://iptvuk.store/editorial-policy/">editorial policy</a>, <a href="https://iptvuk.store/terms-of-service/">terms</a>, <a href="https://iptvuk.store/privacy-policy/">privacy policy</a>, <a href="https://iptvuk.store/dmca-policy/">DMCA policy</a> and <a href="https://iptvuk.store/refund-policy/">refund policy</a>.</p>
+  </section>
+  </div>
+</main>
+<footer class="explore">
+  <div class="wrap">
+    <h2>Explore More from IPTV UK</h2>
+    <div class="explore-grid">
+      <div class="explore-group">
+        <h3>IPTV UK</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/">IPTV UK Home</a></li>
+          <li><a href="https://iptvuk.store/pricing/">Pricing</a></li>
+          <li><a href="https://iptvuk.store/faq/">FAQ</a></li>
+          <li><a href="https://iptvuk.store/about/">About Us</a></li>
+          <li><a href="https://iptvuk.store/contact/">Contact</a></li>
+          <li><a href="https://iptvuk.store/iptv-channels/">Channels</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>IPTV Guides</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/guides/">All IPTV Guides</a></li>
+          <li><a href="https://iptvuk.store/guides/what-is-iptv/">What Is IPTV?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-setup/">IPTV Setup Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/is-iptv-legal-in-the-uk/">Is IPTV Legal in the UK?</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-vs-sky/">IPTV vs Sky</a></li>
+          <li><a href="https://iptvuk.store/guides/iptv-internet-speed/">IPTV Internet Speed</a></li>
+          <li><a href="https://iptvuk.store/guides/xtream-codes/">Xtream Codes Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/m3u-playlist/">M3U Playlist Guide</a></li>
+          <li><a href="https://iptvuk.store/guides/epg/">EPG Guide</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>IPTV Apps</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-apps/">All IPTV Apps</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/tivimate/">TiviMate</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/iptv-smarters-pro/">IPTV Smarters Pro</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/xciptv/">XCIPTV</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/ibo-player/">IBO Player</a></li>
+          <li><a href="https://iptvuk.store/iptv-apps/smart-iptv/">Smart IPTV</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Devices</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/iptv-devices/">All IPTV Devices</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/firestick/">Firestick</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/android-tv/">Android TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/smart-tv/">Smart TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/samsung-tv/">Samsung TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/lg-tv/">LG TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/apple-tv/">Apple TV</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/windows-mac/">Windows &amp; Mac</a></li>
+          <li><a href="https://iptvuk.store/iptv-devices/iphone-ipad/">iPhone &amp; iPad</a></li>
+        </ul>
+      </div>
+      <div class="explore-group">
+        <h3>Help &amp; Policies</h3>
+        <ul>
+          <li><a href="https://iptvuk.store/help/">Help Centre</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-not-working/">IPTV Not Working</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-login-problems/">Login Problems</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-freezing/">IPTV Freezing</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-buffering/">IPTV Buffering</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-epg-not-updating/">EPG Not Updating</a></li>
+          <li><a href="https://iptvuk.store/help/iptv-channels-not-loading/">Channels Not Loading</a></li>
+          <li><a href="https://iptvuk.store/editorial-policy/">Editorial Policy</a></li>
+          <li><a href="https://iptvuk.store/dmca-policy/">DMCA Policy</a></li>
+          <li><a href="https://iptvuk.store/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="https://iptvuk.store/terms-of-service/">Terms of Service</a></li>
+          <li><a href="https://iptvuk.store/refund-policy/">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-note">IPTV UK — <a href="https://iptvuk.store/">iptvuk.store</a></p>
+  </div>
+</footer>
+</body>
+</html>
